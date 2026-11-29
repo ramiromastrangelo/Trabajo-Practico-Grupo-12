@@ -33,6 +33,7 @@ body{
     font-family: var(--fuente-principal);
     background-color: var(--color-fondo);
    padding-top: 3rem;
+   
 
 }
 .modo-oscuro{
@@ -60,6 +61,11 @@ body{
 .menu-superior a:hover {
     background-color: var(--color-secundario);
 }
+#btn-modo:hover {
+    background-color: var(--color-secundario);
+    border-color: var(--color-texto-claro);
+    color: var(--color-texto-claro);
+} /* Boton Modo Oscuro Parcheado*/
 
 /* Seccion exclusiva: Index*/
 /* Contenedores Base */
@@ -1150,8 +1156,8 @@ body.modo-oscuro,
 body.oscuro,
 body.modo-oscuro.pagina-contacto,
 body.oscuro.pagina-contacto {
-    background-color: #121212 !important;
-    color: #e0e0e0 !important;
+    background-color: #121212 ;
+    color: #e0e0e0 ;
 }
 
 /* Bloque verde del título (Hero) y Lugares y Entornos */
@@ -1159,7 +1165,7 @@ body.modo-oscuro .hero-index,
 body.oscuro .hero-index,
 body.modo-oscuro .seccion-alternalterna,
 body.oscuro .seccion-alternalterna {
-    background-color: #1a1a1a !important;
+    background-color: #1a1a1a; 
     border: 1px solid #333333;
 }
 
@@ -1172,8 +1178,8 @@ body.modo-oscuro .curiosidad,
 body.oscuro .curiosidad,
 body.modo-oscuro .lugares-article,
 body.oscuro .lugares-article {
-    background-color: #1e1e20 !important;
-    border-color: #3a3a3d !important;
+    background-color: #1e1e20 ;
+    border-color: #3a3a3d ;
 }
 
 /* Botones de Contacto y del Index */
@@ -1183,8 +1189,8 @@ body.modo-oscuro .boton-primario,
 body.oscuro .boton-primario,
 body.modo-oscuro .boton-secundario,
 body.oscuro .boton-secundario {
-    background-color: #2a2a2d !important;
-    border: 1px solid #555555 !important;
+    background-color: #2a2a2d ;
+    border: 1px solid #555555 ;
 }
 
 /* Footer */
@@ -1192,5 +1198,5 @@ body.modo-oscuro .footer-principal,
 body.oscuro .footer-principal,
 body.modo-oscuro .pagina-ciudades footer,
 body.oscuro .pagina-ciudades footer {
-    background-color: #0b0b0c !important;
+    background-color: #0b0b0c ;
 }
