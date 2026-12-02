@@ -100,14 +100,14 @@ document.addEventListener("DOMContentLoaded", () => {
     const dia = ahora.getDay();
     const hora = ahora.getHours();
     const esDiaHabil = dia >= 1 && dia <= 5;
-    const esHorarioComercial = hora >= 9 && hora < 18;
+    const esHorarioComercial = hora >= 8 && hora < 18;
 
     estadoAtencion.style.marginTop = "8px";
     estadoAtencion.style.fontWeight = "bold";
     estadoAtencion.style.fontSize = "0.9rem";
 
     if (esDiaHabil && esHorarioComercial) {
-      estadoAtencion.innerHTML = "🟢 Oficinas abiertas ahora (9:00 a 18:00 hs)";
+      estadoAtencion.innerHTML = "🟢 Oficinas abiertas ahora (8:00 a 18:00 hs)";
       estadoAtencion.style.color = "#8ab894";
     } else {
       estadoAtencion.innerHTML = "🔴 Cerrado ahora (Dejanos tu consulta en el formulario)";
