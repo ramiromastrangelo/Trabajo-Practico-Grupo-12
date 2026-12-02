@@ -29,12 +29,13 @@ header{
     z-index: 1500;
 }
 /*Estilos para el body*/
-body{
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     font-family: var(--fuente-principal);
     background-color: var(--color-fondo);
-   padding-top: 3rem;
-   
-
+    padding-top: 3rem;
 }
 .modo-oscuro{
     background: #1a1a1a;
@@ -177,26 +178,7 @@ body{
     margin-bottom: 15px;
     line-height: 1.5;
 }
-/* Contacto Index */
-.tarjeta-contacto-index {
-    font-style: normal;
-    background-color: #28282b;
-    border-left: 5px solid var(--color-secundario);
-    padding: 1.5rem;
-    margin: 1.5rem auto;
-    border-radius: 4px;
-    max-width: 500px;
-    text-align: left;
-}
-.enlace-contacto {
-    color: #ffffff;
-    text-decoration: none;
-    transition: color 0.3s ease;
-}
-.enlace-contacto:hover {
-    color: #0066cc;
-    text-decoration: underline;
-}
+
 /* Botones Interactivos */
 .contenedor-boton {
     text-align: center;
@@ -245,7 +227,7 @@ body{
     color: #ffffff;
     text-align: center;
     padding: 2rem 1rem;
-    margin-top: 4rem;
+    margin-top: auto;
     border-top: 4px solid var(--color-secundario);
 }
 .footer-principal p {
